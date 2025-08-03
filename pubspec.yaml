@@ -1,0 +1,68 @@
+name: lincon_sculpture_trial
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path_provider: ^2.1.2
+  path: ^1.8.3
+  flutter_native_splash: ^2.4.5  # Only keep this one
+  flutter_spinkit: ^5.2.1
+  font_awesome_flutter: ^10.7.0
+  url_launcher: ^6.0.9
+  flutter_tts: ^3.8.5
+  geolocator: ^9.0.2
+  google_maps_flutter: ^2.2.3
+  permission_handler: ^11.0.1
+  webview_flutter: ^4.0.0
+  location: ^5.0.0
+  cached_network_image: ^3.2.3
+  http: ^0.13.5
+  flutter_launcher_icons: ^0.13.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/app_icon.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/sculpture_trail.db
+    - assets/splash_logo.png
+    - assets/images/
+    - assets/instagram.png
+    - assets/google_marker.png
+
+  fonts:
+    - family: Arial
+      fonts:
+        - asset: assets/fonts/arial.ttf
+        - asset: assets/fonts/arial-bold.ttf
+          weight: 700
+
+
+flutter_native_splash:
+  color: "#0E3E64"
+  image: assets/splash_logo.png
+  android: true
+  ios: true
+  web: false
+  android_12:
+    icon_background_color: "#0E3E64"
+  fullscreen: true
+  # Add these new parameters:
+  android_gravity: center
+  ios_content_mode: center
